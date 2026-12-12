@@ -1,0 +1,117 @@
+Command: /home2/B132B/SuhasH/VLSI_RN_OFFLINE/UVM_LABS/extra_assignments/configuration/sim/./simv -a test.log +ntb_random_seed_automatic +UVM_TESTNAME=ram_base_test
+Chronologic VCS simulator copyright 1991-2025
+Contains Synopsys proprietary information.
+Compiler version X-2025.06_Full64; Runtime version X-2025.06_Full64;  Nov 24 11:50 2026
+NOTE: automatic random seed used: 3640232528
+----------------------------------------------------------------
+UVM-1.1d.Synopsys
+(C) 2007-2013 Mentor Graphics Corporation
+(C) 2007-2013 Cadence Design Systems, Inc.
+(C) 2006-2013 Synopsys, Inc.
+(C) 2011-2013 Cypress Semiconductor Corp.
+----------------------------------------------------------------
+
+  ***********       IMPORTANT RELEASE NOTES         ************
+
+  You are using a version of the UVM library that has been compiled
+  with `UVM_NO_DEPRECATED undefined.
+  See http://www.eda.org/svdb/view.php?id=3313 for more details.
+
+  You are using a version of the UVM library that has been compiled
+  with `UVM_OBJECT_MUST_HAVE_CONSTRUCTOR undefined.
+  See http://www.eda.org/svdb/view.php?id=3770 for more details.
+
+      (Specify +UVM_NO_RELNOTES to turn off this notice)
+
+UVM_INFO @ 0: reporter [RNTST] Running test ram_base_test...
+UVM_INFO ../wr_agt_top/ram_wr_driver.sv(74) @ 0: uvm_test_top.envh.agt_top.wr_agth[0].drvh [ram_wr_driver] This is Driver run phase
+Hello
+UVM_INFO ../wr_agt_top/ram_wr_monitor.sv(51) @ 0: uvm_test_top.envh.agt_top.wr_agth[0].monh [ram_wr_monitor] THIS IS MONITOR IN RUN
+UVM_INFO ../wr_agt_top/ram_wr_driver.sv(74) @ 0: uvm_test_top.envh.agt_top.wr_agth[1].drvh [ram_wr_driver] This is Driver run phase
+Hello
+UVM_INFO ../wr_agt_top/ram_wr_monitor.sv(51) @ 0: uvm_test_top.envh.agt_top.wr_agth[1].monh [ram_wr_monitor] THIS IS MONITOR IN RUN
+UVM_INFO ../wr_agt_top/ram_wr_monitor.sv(51) @ 0: uvm_test_top.envh.agt_top.wr_agth[2].monh [ram_wr_monitor] THIS IS MONITOR IN RUN
+UVM_INFO ../wr_agt_top/ram_wr_driver.sv(74) @ 0: uvm_test_top.envh.agt_top.wr_agth[3].drvh [ram_wr_driver] This is Driver run phase
+Hello
+UVM_INFO ../wr_agt_top/ram_wr_monitor.sv(51) @ 0: uvm_test_top.envh.agt_top.wr_agth[3].monh [ram_wr_monitor] THIS IS MONITOR IN RUN
+UVM_INFO ../wr_agt_top/ram_wr_driver.sv(74) @ 0: uvm_test_top.envh.agt_top.wr_agth[4].drvh [ram_wr_driver] This is Driver run phase
+Hello
+UVM_INFO ../wr_agt_top/ram_wr_monitor.sv(51) @ 0: uvm_test_top.envh.agt_top.wr_agth[4].monh [ram_wr_monitor] THIS IS MONITOR IN RUN
+UVM_INFO @ 0: reporter [UVMTOP] UVM testbench topology:
+----------------------------------------------------------------
+Name                         Type                    Size  Value
+----------------------------------------------------------------
+uvm_test_top                 ram_base_test           -     @456 
+  envh                       ram_env                 -     @468 
+    agt_top                  ram_wr_agt_top          -     @488 
+      wr_agth[0]             ram_wr_agent            -     @497 
+        drvh                 ram_wr_driver           -     @550 
+          rsp_port           uvm_analysis_port       -     @567 
+          seq_item_port      uvm_seq_item_pull_port  -     @558 
+        monh                 ram_wr_monitor          -     @542 
+        seqrh                ram_wr_sequencer        -     @576 
+          rsp_export         uvm_analysis_export     -     @584 
+          seq_item_export    uvm_seq_item_pull_imp   -     @690 
+          arbitration_queue  array                   0     -    
+          lock_queue         array                   0     -    
+          num_last_reqs      integral                32    'd1  
+          num_last_rsps      integral                32    'd1  
+      wr_agth[1]             ram_wr_agent            -     @505 
+        drvh                 ram_wr_driver           -     @718 
+          rsp_port           uvm_analysis_port       -     @735 
+          seq_item_port      uvm_seq_item_pull_port  -     @726 
+        monh                 ram_wr_monitor          -     @710 
+        seqrh                ram_wr_sequencer        -     @744 
+          rsp_export         uvm_analysis_export     -     @752 
+          seq_item_export    uvm_seq_item_pull_imp   -     @858 
+          arbitration_queue  array                   0     -    
+          lock_queue         array                   0     -    
+          num_last_reqs      integral                32    'd1  
+          num_last_rsps      integral                32    'd1  
+      wr_agth[2]             ram_wr_agent            -     @513 
+        monh                 ram_wr_monitor          -     @878 
+      wr_agth[3]             ram_wr_agent            -     @521 
+        drvh                 ram_wr_driver           -     @899 
+          rsp_port           uvm_analysis_port       -     @916 
+          seq_item_port      uvm_seq_item_pull_port  -     @907 
+        monh                 ram_wr_monitor          -     @891 
+        seqrh                ram_wr_sequencer        -     @925 
+          rsp_export         uvm_analysis_export     -     @933 
+          seq_item_export    uvm_seq_item_pull_imp   -     @1039
+          arbitration_queue  array                   0     -    
+          lock_queue         array                   0     -    
+          num_last_reqs      integral                32    'd1  
+          num_last_rsps      integral                32    'd1  
+      wr_agth[4]             ram_wr_agent            -     @529 
+        drvh                 ram_wr_driver           -     @1067
+          rsp_port           uvm_analysis_port       -     @1084
+          seq_item_port      uvm_seq_item_pull_port  -     @1075
+        monh                 ram_wr_monitor          -     @1059
+        seqrh                ram_wr_sequencer        -     @1093
+          rsp_export         uvm_analysis_export     -     @1101
+          seq_item_export    uvm_seq_item_pull_imp   -     @1207
+          arbitration_queue  array                   0     -    
+          lock_queue         array                   0     -    
+          num_last_reqs      integral                32    'd1  
+          num_last_rsps      integral                32    'd1  
+----------------------------------------------------------------
+
+
+--- UVM Report Summary ---
+
+** Report counts by severity
+UVM_INFO :   11
+UVM_WARNING :    0
+UVM_ERROR :    0
+UVM_FATAL :    0
+** Report counts by id
+[RNTST]     1
+[UVMTOP]     1
+[ram_wr_driver]     4
+[ram_wr_monitor]     5
+$finish called from file "/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm/base/uvm_root.svh", line 437.
+$finish at simulation time                    0
+           V C S   S i m u l a t i o n   R e p o r t 
+Time: 0 ps
+CPU Time:      0.250 seconds;       Data structure size:   0.5Mb
+Tue Nov 24 11:50:01 2026

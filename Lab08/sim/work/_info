@@ -1,0 +1,300 @@
+m255
+K4
+z2
+Z0 !s12c _opt1
+Z1 !s99 nomlopt
+R0
+R1
+R0
+R1
+R0
+R1
+R0
+R1
+R0
+R1
+R0
+R1
+R0
+R1
+R0
+R1
+R0
+R1
+R0
+R1
+R0
+R1
+R0
+R1
+Z2 !s12c _opt
+R1
+R2
+R1
+R0
+R1
+R2
+R1
+R2
+R1
+R2
+R1
+R2
+R1
+R2
+R1
+R2
+R1
+R2
+R1
+!s11f MIXED_VERSIONS
+13
+!s112 1.1
+!i10d 8192
+!i10e 25
+!i10f 100
+cModel Technology
+Z3 d/home2/B132B/SuhasH/VLSI_RN_OFFLINE/UVM_LABS/Lab08/sim
+T_opt1
+!s11d ram_test_pkg /home2/B132B/SuhasH/VLSI_RN_OFFLINE/UVM_LABS/Lab08/sim/work 1 ram_if 1 /home2/B132B/SuhasH/VLSI_RN_OFFLINE/UVM_LABS/Lab08/sim/work 
+!s11d uvm_pkg /home/cad/eda/MENTORGRAPHICS/Questasim/questasim/uvm-1.1d 1 ram_if 1 /home2/B132B/SuhasH/VLSI_RN_OFFLINE/UVM_LABS/Lab08/sim/work 
+!s110 1796113442
+V7l`]0SOSJE=k>dzn4<mMh1
+04 3 4 work top fast 0
+=1-000ae431a4f1-6b0e8422-53001-268b4f
+R1
+!s12f OEM100
+!s12b OEM100
+!s124 OEM100
+o-quiet -auto_acc_if_foreign -work work +acc
+Z4 tCvgOpt 0
+n@_opt1
+OL;O;2024.1_2;79
+R3
+vdual_mem
+Z5 2../rtl/dual_mem.v|../rtl/mem_dec.v|../rtl/ram_4096.v|../rtl/ram_chip.sv|../rtl/ram_if.sv|../test/ram_test_pkg.sv|../tb/top.sv
+Z6 !s110 1796620881
+!i10b 1
+!s100 bbS3Oz5PLZK3a:Ceb[hDA3
+IY9V:n=MhOIlDb7cfb7D7J0
+R3
+Z7 w1782730164
+8../rtl/dual_mem.v
+F../rtl/dual_mem.v
+!i122 44
+L0 24 51
+Z8 VDg1SIo80bB@j0V0VzS_@n1
+Z9 OL;L;2024.1_2;79
+r1
+!s85 0
+31
+Z10 !s108 1796620881.000000
+!s107 ../test/ram_vtest_lib.sv|../tb/ram_tb.sv|../tb/ram_scoreboard.sv|../tb/ram_virtual_seqs.sv|../tb/ram_virtual_sequencer.sv|../rd_agt_top/ram_rd_agt_top.sv|../rd_agt_top/ram_rd_agent.sv|../rd_agt_top/ram_rd_driver.sv|../rd_agt_top/ram_rd_seqs.sv|../rd_agt_top/ram_rd_sequencer.sv|../rd_agt_top/ram_rd_monitor.sv|../rd_agt_top/read_xtn.sv|../wr_agt_top/ram_wr_seqs.sv|../wr_agt_top/ram_wr_agt_top.sv|../wr_agt_top/ram_wr_agent.sv|../wr_agt_top/ram_wr_sequencer.sv|../wr_agt_top/ram_wr_monitor.sv|../wr_agt_top/ram_wr_driver.sv|../tb/ram_env_config.sv|../rd_agt_top/ram_rd_agent_config.sv|../wr_agt_top/ram_wr_agent_config.sv|../wr_agt_top/write_xtn.sv|../tb/tb_defs.sv|/home/cad/eda/MENTORGRAPHICS/Questasim/questasim/uvm-1.1d/../verilog_src/uvm-1.1d/src/macros/uvm_deprecated_defines.svh|/home/cad/eda/MENTORGRAPHICS/Questasim/questasim/uvm-1.1d/../verilog_src/uvm-1.1d/src/macros/uvm_reg_defines.svh|/home/cad/eda/MENTORGRAPHICS/Questasim/questasim/uvm-1.1d/../verilog_src/uvm-1.1d/src/macros/uvm_callback_defines.svh|/home/cad/eda/MENTORGRAPHICS/Questasim/questasim/uvm-1.1d/../verilog_src/uvm-1.1d/src/macros/uvm_sequence_defines.svh|/home/cad/eda/MENTORGRAPHICS/Questasim/questasim/uvm-1.1d/../verilog_src/uvm-1.1d/src/tlm1/uvm_tlm_imps.svh|/home/cad/eda/MENTORGRAPHICS/Questasim/questasim/uvm-1.1d/../verilog_src/uvm-1.1d/src/macros/uvm_tlm_defines.svh|/home/cad/eda/MENTORGRAPHICS/Questasim/questasim/uvm-1.1d/../verilog_src/uvm-1.1d/src/macros/uvm_printer_defines.svh|/home/cad/eda/MENTORGRAPHICS/Questasim/questasim/uvm-1.1d/../verilog_src/uvm-1.1d/src/macros/uvm_object_defines.svh|/home/cad/eda/MENTORGRAPHICS/Questasim/questasim/uvm-1.1d/../verilog_src/uvm-1.1d/src/macros/uvm_phase_defines.svh|/home/cad/eda/MENTORGRAPHICS/Questasim/questasim/uvm-1.1d/../verilog_src/uvm-1.1d/src/macros/uvm_message_defines.svh|/home/cad/eda/MENTORGRAPHICS/Questasim/questasim/uvm-1.1d/../verilog_src/uvm-1.1d/src/macros/uvm_version_defines.svh|/home/cad/eda/MENTORGRAPHICS/Questasim/questasim/uvm-1.1d/../verilog_src/uvm-1.1d/src/uvm_macros.svh|../tb/top.sv|../test/ram_test_pkg.sv|../rtl/ram_if.sv|../rtl/ram_chip.sv|../rtl/ram_4096.v|../rtl/mem_dec.v|../rtl/dual_mem.v|
+Z11 !s90 -work|work|../rtl/dual_mem.v|../rtl/mem_dec.v|../rtl/ram_4096.v|../rtl/ram_chip.sv|../rtl/ram_if.sv|+incdir+../tb|+incdir+../test|+incdir+../wr_agt_top|+incdir+../rd_agt_top|../test/ram_test_pkg.sv|../tb/top.sv|
+!i113 0
+Z12 o-work work -L mtiAvm -L mtiRnm -L mtiOvm -L mtiUvm -L mtiUPF -L infact
+Z13 !s92 -work work +incdir+../tb +incdir+../test +incdir+../wr_agt_top +incdir+../rd_agt_top -L mtiAvm -L mtiRnm -L mtiOvm -L mtiUvm -L mtiUPF -L infact
+R4
+vmem_dec
+R5
+R6
+!i10b 1
+!s100 H7EzMT^[zzZ8N;cQ5AKb`0
+IjGBgZjSMmWzl3=i?8`zgn1
+R3
+R7
+8../rtl/mem_dec.v
+F../rtl/mem_dec.v
+!i122 44
+L0 24 26
+R8
+R9
+r1
+!s85 0
+31
+R10
+Z14 !s107 ../test/ram_vtest_lib.sv|../tb/ram_tb.sv|../tb/ram_scoreboard.sv|../tb/ram_virtual_seqs.sv|../tb/ram_virtual_sequencer.sv|../rd_agt_top/ram_rd_agt_top.sv|../rd_agt_top/ram_rd_agent.sv|../rd_agt_top/ram_rd_driver.sv|../rd_agt_top/ram_rd_seqs.sv|../rd_agt_top/ram_rd_sequencer.sv|../rd_agt_top/ram_rd_monitor.sv|../rd_agt_top/read_xtn.sv|../wr_agt_top/ram_wr_seqs.sv|../wr_agt_top/ram_wr_agt_top.sv|../wr_agt_top/ram_wr_agent.sv|../wr_agt_top/ram_wr_sequencer.sv|../wr_agt_top/ram_wr_monitor.sv|../wr_agt_top/ram_wr_driver.sv|../tb/ram_env_config.sv|../rd_agt_top/ram_rd_agent_config.sv|../wr_agt_top/ram_wr_agent_config.sv|../wr_agt_top/write_xtn.sv|../tb/tb_defs.sv|/home/cad/eda/MENTORGRAPHICS/Questasim/questasim/uvm-1.1d/../verilog_src/uvm-1.1d/src/macros/uvm_deprecated_defines.svh|/home/cad/eda/MENTORGRAPHICS/Questasim/questasim/uvm-1.1d/../verilog_src/uvm-1.1d/src/macros/uvm_reg_defines.svh|/home/cad/eda/MENTORGRAPHICS/Questasim/questasim/uvm-1.1d/../verilog_src/uvm-1.1d/src/macros/uvm_callback_defines.svh|/home/cad/eda/MENTORGRAPHICS/Questasim/questasim/uvm-1.1d/../verilog_src/uvm-1.1d/src/macros/uvm_sequence_defines.svh|/home/cad/eda/MENTORGRAPHICS/Questasim/questasim/uvm-1.1d/../verilog_src/uvm-1.1d/src/tlm1/uvm_tlm_imps.svh|/home/cad/eda/MENTORGRAPHICS/Questasim/questasim/uvm-1.1d/../verilog_src/uvm-1.1d/src/macros/uvm_tlm_defines.svh|/home/cad/eda/MENTORGRAPHICS/Questasim/questasim/uvm-1.1d/../verilog_src/uvm-1.1d/src/macros/uvm_printer_defines.svh|/home/cad/eda/MENTORGRAPHICS/Questasim/questasim/uvm-1.1d/../verilog_src/uvm-1.1d/src/macros/uvm_object_defines.svh|/home/cad/eda/MENTORGRAPHICS/Questasim/questasim/uvm-1.1d/../verilog_src/uvm-1.1d/src/macros/uvm_phase_defines.svh|/home/cad/eda/MENTORGRAPHICS/Questasim/questasim/uvm-1.1d/../verilog_src/uvm-1.1d/src/macros/uvm_message_defines.svh|/home/cad/eda/MENTORGRAPHICS/Questasim/questasim/uvm-1.1d/../verilog_src/uvm-1.1d/src/macros/uvm_version_defines.svh|/home/cad/eda/MENTORGRAPHICS/Questasim/questasim/uvm-1.1d/../verilog_src/uvm-1.1d/src/uvm_macros.svh|../tb/top.sv|../test/ram_test_pkg.sv|../rtl/ram_if.sv|../rtl/ram_chip.sv|../rtl/ram_4096.v|../rtl/mem_dec.v|../rtl/dual_mem.v|
+R11
+!i113 0
+R12
+R13
+R4
+vram_4096
+R5
+R6
+!i10b 1
+!s100 8Cmi;Yhf[5Lhg@g<N[^T`0
+IofH3[RA3:5Z>h<IcOkFzj3
+R3
+R7
+8../rtl/ram_4096.v
+F../rtl/ram_4096.v
+!i122 44
+L0 27 91
+R8
+R9
+r1
+!s85 0
+31
+R10
+R14
+R11
+!i113 0
+R12
+R13
+R4
+vram_chip
+R5
+Z15 DXx6 sv_std 3 std 0 22 9oUSJO;AeEaW`l:M@^WG92
+R6
+!i10b 1
+!s100 0MZl^Pc2ZBVlSoQ[?dZO52
+InB^MTSfAYcKAh_OTSd67e2
+S1
+R3
+R7
+8../rtl/ram_chip.sv
+F../rtl/ram_chip.sv
+!i122 44
+L0 25 10
+R8
+R9
+r1
+!s85 0
+31
+R10
+R14
+R11
+!i113 0
+R12
+R13
+R4
+Yram_if
+R5
+R15
+R6
+!i10b 1
+!s100 Hz5>fZ`Zj?W2ef5f=dC892
+I>0XJ6NnKOTeNiDNQ>8k>l1
+S1
+R3
+R7
+8../rtl/ram_if.sv
+F../rtl/ram_if.sv
+!i122 44
+L0 28 0
+R8
+R9
+r1
+!s85 0
+31
+R10
+R14
+R11
+!i113 0
+R12
+R13
+R4
+Xram_test_pkg
+R5
+!s115 ram_if
+R15
+Z16 DXx6 mtiUvm 7 uvm_pkg 0 22 MiVhEBb9cnBN5^J=<XBKI2
+R6
+!i10b 1
+!s100 EV<I>=Sb>_HDIZbWWMLJm0
+IlhR]Zh@eFe9gkVX:PCeKi2
+S1
+R3
+w1796113561
+8../test/ram_test_pkg.sv
+F../test/ram_test_pkg.sv
+Z17 F/home/cad/eda/MENTORGRAPHICS/Questasim/questasim/uvm-1.1d/../verilog_src/uvm-1.1d/src/uvm_macros.svh
+Z18 F/home/cad/eda/MENTORGRAPHICS/Questasim/questasim/uvm-1.1d/../verilog_src/uvm-1.1d/src/macros/uvm_version_defines.svh
+Z19 F/home/cad/eda/MENTORGRAPHICS/Questasim/questasim/uvm-1.1d/../verilog_src/uvm-1.1d/src/macros/uvm_message_defines.svh
+Z20 F/home/cad/eda/MENTORGRAPHICS/Questasim/questasim/uvm-1.1d/../verilog_src/uvm-1.1d/src/macros/uvm_phase_defines.svh
+Z21 F/home/cad/eda/MENTORGRAPHICS/Questasim/questasim/uvm-1.1d/../verilog_src/uvm-1.1d/src/macros/uvm_object_defines.svh
+Z22 F/home/cad/eda/MENTORGRAPHICS/Questasim/questasim/uvm-1.1d/../verilog_src/uvm-1.1d/src/macros/uvm_printer_defines.svh
+Z23 F/home/cad/eda/MENTORGRAPHICS/Questasim/questasim/uvm-1.1d/../verilog_src/uvm-1.1d/src/macros/uvm_tlm_defines.svh
+Z24 F/home/cad/eda/MENTORGRAPHICS/Questasim/questasim/uvm-1.1d/../verilog_src/uvm-1.1d/src/tlm1/uvm_tlm_imps.svh
+Z25 F/home/cad/eda/MENTORGRAPHICS/Questasim/questasim/uvm-1.1d/../verilog_src/uvm-1.1d/src/macros/uvm_sequence_defines.svh
+Z26 F/home/cad/eda/MENTORGRAPHICS/Questasim/questasim/uvm-1.1d/../verilog_src/uvm-1.1d/src/macros/uvm_callback_defines.svh
+Z27 F/home/cad/eda/MENTORGRAPHICS/Questasim/questasim/uvm-1.1d/../verilog_src/uvm-1.1d/src/macros/uvm_reg_defines.svh
+Z28 F/home/cad/eda/MENTORGRAPHICS/Questasim/questasim/uvm-1.1d/../verilog_src/uvm-1.1d/src/macros/uvm_deprecated_defines.svh
+F../tb/tb_defs.sv
+F../wr_agt_top/write_xtn.sv
+F../wr_agt_top/ram_wr_agent_config.sv
+F../rd_agt_top/ram_rd_agent_config.sv
+F../tb/ram_env_config.sv
+F../wr_agt_top/ram_wr_driver.sv
+F../wr_agt_top/ram_wr_monitor.sv
+F../wr_agt_top/ram_wr_sequencer.sv
+F../wr_agt_top/ram_wr_agent.sv
+F../wr_agt_top/ram_wr_agt_top.sv
+F../wr_agt_top/ram_wr_seqs.sv
+F../rd_agt_top/read_xtn.sv
+F../rd_agt_top/ram_rd_monitor.sv
+F../rd_agt_top/ram_rd_sequencer.sv
+F../rd_agt_top/ram_rd_seqs.sv
+F../rd_agt_top/ram_rd_driver.sv
+F../rd_agt_top/ram_rd_agent.sv
+F../rd_agt_top/ram_rd_agt_top.sv
+F../tb/ram_virtual_sequencer.sv
+F../tb/ram_virtual_seqs.sv
+F../tb/ram_scoreboard.sv
+F../tb/ram_tb.sv
+F../test/ram_vtest_lib.sv
+!i122 44
+L0 23 0
+VlhR]Zh@eFe9gkVX:PCeKi2
+R9
+r1
+!s85 0
+31
+R10
+R14
+R11
+!i113 0
+R12
+R13
+R4
+vtop
+R5
+R15
+R16
+DXx4 work 12 ram_test_pkg 0 22 lhR]Zh@eFe9gkVX:PCeKi2
+R6
+!i10b 1
+!s100 E^z0UkYNWjfb_<5iCOc;L0
+IoH9=A@26CFf9BXCBjbdU>3
+S1
+R3
+R7
+8../tb/top.sv
+F../tb/top.sv
+R17
+R18
+R19
+R20
+R21
+R22
+R23
+R24
+R25
+R26
+R27
+R28
+!i122 44
+L0 24 6508
+R8
+R9
+r1
+!s85 0
+31
+R10
+R14
+R11
+!i113 0
+R12
+R13
+R4

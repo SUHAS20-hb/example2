@@ -1,0 +1,42 @@
+QuestaSim-64 qrun 2024.1_2 Utility 2024.03 Mar 28 2024
+Start time: 09:29:26 on Nov 04,2026
+qrun exam.sv 
+Creating library './work'.
+QuestaSim-64 vlog 2024.1_2 Compiler 2024.03 Mar 28 2024
+Start time: 09:29:26 on Nov 04,2026
+vlog exam.sv -work ./work -statslog qrun.out/stats_log -writesessionid "+qrun.out/top_dus" -csession=incr -csessionid=0 
+** Note: (vlog-2286) exam.sv(3): Using implicit +incdir+/home/cad/eda/MENTORGRAPHICS/Questasim/questasim/uvm-1.1d/../verilog_src/uvm-1.1d/src from import uvm_pkg
+-- Compiling package exam_sv_unit
+-- Importing package mtiUvm.uvm_pkg (uvm-1.1d Built-in)
+** Error (suppressible): (vlog-13276) exam.sv(51:15): Could not find field/method name (q) in 'rhs' of 'rhs.q'.
+** Error (suppressible): (vlog-13276) exam.sv(52:15): Could not find field/method name (phone_no) in 'rhs' of 'rhs.phone_no'.
+** Error (suppressible): (vlog-13276) exam.sv(53:17): Could not find field/method name (phone_bill) in 'rhs' of 'rhs.phone_bill'.
+** Error (suppressible): exam.sv(69): (vlog-13266) No actual value has been specified for a formal argument 'comparer' that does not have a default value.
+** Error (suppressible): (vlog-13276) exam.sv(70:16): Could not find field/method name (q) in 'rhs' of 'rhs.q'.
+** Error (suppressible): (vlog-13276) exam.sv(71:16): Could not find field/method name (phone_no) in 'rhs' of 'rhs.phone_no'.
+** Error (suppressible): (vlog-13276) exam.sv(72:18): Could not find field/method name (phone_bill) in 'rhs' of 'rhs.phone_bill'.
+** Error (suppressible): exam.sv(82): (vlog-7041) String assignment:  Arg. 'value' of 'print_field':  Assigning a string to a packed type requires a cast.
+** Error (suppressible): exam.sv(31): (vlog-2731) Method never defined for 'function' 'do_unpack'.
+** Warning: exam.sv(31): (vlog-13424) Static arguments detected in function|task. 
+This is deprecated functionality, did you mean "static task|function (args)"?
+** Error: exam.sv(91): Virtual method 'do_pack' has more arguments than the method in class 'uvm_object' or a return type mismatch
+-- Compiling module top
+** Error: exam.sv(116): (vlog-2164) Class or package 'trans' not found.
+** Error: (vlog-13069) exam.sv(116): near "::": syntax error, unexpected ::, expecting ';'.
+** Error: exam.sv(116): (vlog-2164) Class or package 'type_id' not found.
+** Error: exam.sv(118): (vlog-2164) Class or package 'trans' not found.
+** Error: (vlog-13069) exam.sv(118): near "::": syntax error, unexpected ::, expecting ';'.
+** Error: exam.sv(118): (vlog-2164) Class or package 'type_id' not found.
+** Error: exam.sv(125): (vlog-2164) Class or package 'trans' not found.
+** Error: (vlog-13069) exam.sv(125): near "::": syntax error, unexpected ::, expecting ';'.
+** Error: exam.sv(125): (vlog-2164) Class or package 'type_id' not found.
+** Error: exam.sv(134): (vlog-2164) Class or package 'trans' not found.
+** Error: (vlog-13069) exam.sv(134): near "::": syntax error, unexpected ::, expecting ';'.
+** Error: exam.sv(134): (vlog-2164) Class or package 'type_id' not found.
+End time: 09:29:26 on Nov 04,2026, Elapsed time: 0:00:00
+Errors: 22, Warnings: 1
+End time: 09:29:26 on Nov 04,2026, Elapsed time: 0:00:00
+*** Summary *********************************************
+    qrun: Errors:   0, Warnings:   0
+    vlog: Errors:  22, Warnings:   1
+  Totals: Errors:  22, Warnings:   1

@@ -1,0 +1,2 @@
+:set guifont=*
+:se nu

@@ -1,0 +1,279 @@
+# vsim -vopt -voptargs="+acc" -coverage -sva -c -do " log -r /* ;run -all; exit" -wlf wave_file1.wlf -l test1.log -sv_seed random work.top "+UVM_TESTNAME=ram_single_addr_test" 
+# Start time: 10:51:21 on Dec 07,2026
+# ** Note: (vsim-8009) Loading existing optimized design _opt1
+# //  Questa Sim-64
+# //  Version 2024.1_2 linux_x86_64 Mar 28 2024
+# //
+# // Unpublished work. Copyright 2024 Siemens
+# //
+# // This material contains trade secrets or otherwise confidential information
+# // owned by Siemens Industry Software Inc. or its affiliates (collectively,
+# // "SISW"), or its licensors. Access to and use of this information is strictly
+# // limited as set forth in the Customer's applicable agreements with SISW.
+# //
+# // This material may not be copied, distributed, or otherwise disclosed outside
+# // of the Customer's facilities without the express written permission of SISW,
+# // and may not be used in any way not expressly authorized by SISW.
+# //
+# Loading sv_std.std
+# Loading work.ram_if(fast)
+# Loading mtiUvm.uvm_pkg(fast)
+# Loading work.ram_test_pkg(fast)
+# Loading mtiUvm.questa_uvm_pkg(fast)
+# Loading work.top(fast)
+# Loading work.ram_if(fast__2)
+# Loading work.ram_chip(fast)
+# Loading work.ram_4096(fast)
+# Loading work.mem_dec(fast)
+# Loading work.dual_mem(fast)
+# Loading /home/cad/eda/MENTORGRAPHICS/Questasim/questasim/uvm-1.1d/linux_x86_64/uvm_dpi.so
+# ** Warning: (vsim-8634) Code was not compiled with coverage options.
+# Sv_Seed = 607392818
+#  log -r /* 
+# run -all
+# ----------------------------------------------------------------
+# UVM-1.1d
+# (C) 2007-2013 Mentor Graphics Corporation
+# (C) 2007-2013 Cadence Design Systems, Inc.
+# (C) 2006-2013 Synopsys, Inc.
+# (C) 2011-2013 Cypress Semiconductor Corp.
+# ----------------------------------------------------------------
+# 
+#   ***********       IMPORTANT RELEASE NOTES         ************
+# 
+#   You are using a version of the UVM library that has been compiled
+#   with `UVM_NO_DEPRECATED undefined.
+#   See http://www.eda.org/svdb/view.php?id=3313 for more details.
+# 
+#   You are using a version of the UVM library that has been compiled
+#   with `UVM_OBJECT_MUST_HAVE_CONSTRUCTOR undefined.
+#   See http://www.eda.org/svdb/view.php?id=3770 for more details.
+# 
+#       (Specify +UVM_NO_RELNOTES to turn off this notice)
+# 
+# UVM_INFO verilog_src/questa_uvm_pkg-1.2/src/questa_uvm_pkg.sv(277) @ 0: reporter [Questa UVM] QUESTA_UVM-1.2.3
+# UVM_INFO verilog_src/questa_uvm_pkg-1.2/src/questa_uvm_pkg.sv(278) @ 0: reporter [Questa UVM]  questa_uvm::init(+struct)
+# UVM_INFO @ 0: reporter [RNTST] Running test ram_single_addr_test...
+# UVM_INFO @ 0: reporter [UVMTOP] UVM testbench topology:
+# --------------------------------------------------------------------
+# Name                         Type                        Size  Value
+# --------------------------------------------------------------------
+# uvm_test_top                 ram_single_addr_test        -     @474 
+#   ram_envh                   ram_tb                      -     @490 
+#     ragt_top                 ram_rd_agt_top              -     @513 
+#       agnth                  ram_rd_agent                -     @730 
+#         drvh                 ram_rd_driver               -     @754 
+#           rsp_port           uvm_analysis_port           -     @769 
+#           seq_item_port      uvm_seq_item_pull_port      -     @761 
+#         monh                 ram_rd_monitor              -     @739 
+#           monitor_port       uvm_analysis_port           -     @746 
+#         seqrh                ram_rd_sequencer            -     @777 
+#           rsp_export         uvm_analysis_export         -     @784 
+#           seq_item_export    uvm_seq_item_pull_imp       -     @878 
+#           arbitration_queue  array                       0     -    
+#           lock_queue         array                       0     -    
+#           num_last_reqs      integral                    32    'd1  
+#           num_last_rsps      integral                    32    'd1  
+#     sb_h                     ram_scoreboard              -     @629 
+#       fifo_rdh               uvm_tlm_analysis_fifo #(T)  -     @636 
+#         analysis_export      uvm_analysis_imp            -     @675 
+#         get_ap               uvm_analysis_port           -     @667 
+#         get_peek_export      uvm_get_peek_imp            -     @651 
+#         put_ap               uvm_analysis_port           -     @659 
+#         put_export           uvm_put_imp                 -     @643 
+#       fifo_wrh               uvm_tlm_analysis_fifo #(T)  -     @683 
+#         analysis_export      uvm_analysis_imp            -     @722 
+#         get_ap               uvm_analysis_port           -     @714 
+#         get_peek_export      uvm_get_peek_imp            -     @698 
+#         put_ap               uvm_analysis_port           -     @706 
+#         put_export           uvm_put_imp                 -     @690 
+#     v_sequencer              ram_virtual_sequencer       -     @520 
+#       rsp_export             uvm_analysis_export         -     @527 
+#       seq_item_export        uvm_seq_item_pull_imp       -     @621 
+#       arbitration_queue      array                       0     -    
+#       lock_queue             array                       0     -    
+#       num_last_reqs          integral                    32    'd1  
+#       num_last_rsps          integral                    32    'd1  
+#     wagt_top                 ram_wr_agt_top              -     @502 
+#       agnth                  ram_wr_agent                -     @898 
+#         drvh                 ram_wr_driver               -     @922 
+#           rsp_port           uvm_analysis_port           -     @937 
+#           seq_item_port      uvm_seq_item_pull_port      -     @929 
+#         monh                 ram_wr_monitor              -     @907 
+#           monitor_port       uvm_analysis_port           -     @914 
+#         seqrh                ram_wr_sequencer            -     @945 
+#           rsp_export         uvm_analysis_export         -     @952 
+#           seq_item_export    uvm_seq_item_pull_imp       -     @1046
+#           arbitration_queue  array                       0     -    
+#           lock_queue         array                       0     -    
+#           num_last_reqs      integral                    32    'd1  
+#           num_last_rsps      integral                    32    'd1  
+# --------------------------------------------------------------------
+# 
+# UVM_INFO @ 0: reporter [UVMTOP] UVM testbench topology:
+# --------------------------------------------------------------------
+# Name                         Type                        Size  Value
+# --------------------------------------------------------------------
+# uvm_test_top                 ram_single_addr_test        -     @474 
+#   ram_envh                   ram_tb                      -     @490 
+#     ragt_top                 ram_rd_agt_top              -     @513 
+#       agnth                  ram_rd_agent                -     @730 
+#         drvh                 ram_rd_driver               -     @754 
+#           rsp_port           uvm_analysis_port           -     @769 
+#           seq_item_port      uvm_seq_item_pull_port      -     @761 
+#         monh                 ram_rd_monitor              -     @739 
+#           monitor_port       uvm_analysis_port           -     @746 
+#         seqrh                ram_rd_sequencer            -     @777 
+#           rsp_export         uvm_analysis_export         -     @784 
+#           seq_item_export    uvm_seq_item_pull_imp       -     @878 
+#           arbitration_queue  array                       0     -    
+#           lock_queue         array                       0     -    
+#           num_last_reqs      integral                    32    'd1  
+#           num_last_rsps      integral                    32    'd1  
+#     sb_h                     ram_scoreboard              -     @629 
+#       fifo_rdh               uvm_tlm_analysis_fifo #(T)  -     @636 
+#         analysis_export      uvm_analysis_imp            -     @675 
+#         get_ap               uvm_analysis_port           -     @667 
+#         get_peek_export      uvm_get_peek_imp            -     @651 
+#         put_ap               uvm_analysis_port           -     @659 
+#         put_export           uvm_put_imp                 -     @643 
+#       fifo_wrh               uvm_tlm_analysis_fifo #(T)  -     @683 
+#         analysis_export      uvm_analysis_imp            -     @722 
+#         get_ap               uvm_analysis_port           -     @714 
+#         get_peek_export      uvm_get_peek_imp            -     @698 
+#         put_ap               uvm_analysis_port           -     @706 
+#         put_export           uvm_put_imp                 -     @690 
+#     v_sequencer              ram_virtual_sequencer       -     @520 
+#       rsp_export             uvm_analysis_export         -     @527 
+#       seq_item_export        uvm_seq_item_pull_imp       -     @621 
+#       arbitration_queue      array                       0     -    
+#       lock_queue             array                       0     -    
+#       num_last_reqs          integral                    32    'd1  
+#       num_last_rsps          integral                    32    'd1  
+#     wagt_top                 ram_wr_agt_top              -     @502 
+#       agnth                  ram_wr_agent                -     @898 
+#         drvh                 ram_wr_driver               -     @922 
+#           rsp_port           uvm_analysis_port           -     @937 
+#           seq_item_port      uvm_seq_item_pull_port      -     @929 
+#         monh                 ram_wr_monitor              -     @907 
+#           monitor_port       uvm_analysis_port           -     @914 
+#         seqrh                ram_wr_sequencer            -     @945 
+#           rsp_export         uvm_analysis_export         -     @952 
+#           seq_item_export    uvm_seq_item_pull_imp       -     @1046
+#           arbitration_queue  array                       0     -    
+#           lock_queue         array                       0     -    
+#           num_last_reqs      integral                    32    'd1  
+#           num_last_rsps      integral                    32    'd1  
+# --------------------------------------------------------------------
+# 
+# UVM_INFO ../wr_agt_top/ram_wr_driver.sv(102) @ 0: uvm_test_top.ram_envh.wagt_top.agnth.drvh [RAM_WR_DRIVER] printing from driver 
+#  -------------------------------------------------------------------------------------------------------
+# Name                           Type       Size  Value                                                  
+# -------------------------------------------------------------------------------------------------------
+# req                            write_xtn  -     @1089                                                  
+#   begin_time                   time       64    0                                                      
+#   depth                        int        32    'd2                                                    
+#   parent sequence (name)       string     12    single_wxtns                                           
+#   parent sequence (full name)  string     55    uvm_test_top.ram_envh.wagt_top.agnth.seqrh.single_wxtns
+#   sequencer                    string     42    uvm_test_top.ram_envh.wagt_top.agnth.seqrh             
+#   data                         integral   64    'd76                                                   
+#   address                      integral   12    'd11                                                   
+#   write                        integral   -1    'd1                                                    
+#   xtn_delay                    integral   65    'd9247636125129392924                                  
+#   xtn_type                     addr_t     1     GOOD_XTN                                               
+# -------------------------------------------------------------------------------------------------------
+# 
+# UVM_INFO ../wr_agt_top/ram_wr_monitor.sv(104) @ 40: uvm_test_top.ram_envh.wagt_top.agnth.monh [RAM_WR_MONITOR] printing from monitor 
+#  --------------------------------------
+# Name         Type       Size  Value   
+# --------------------------------------
+# data_sent    write_xtn  -     @1068   
+#   data       integral   64    'd76    
+#   address    integral   12    'd11    
+#   write      integral   -1    'd1     
+#   xtn_delay  integral   65    'd0     
+#   xtn_type   addr_t     1     GOOD_XTN
+# --------------------------------------
+# 
+# UVM_INFO ../wr_agt_top/ram_wr_monitor.sv(106) @ 40: uvm_test_top.ram_envh.wagt_top.agnth.monh [RAM_WR_MONITOR] printing from monitor 
+#  --------------------------------------
+# Name         Type       Size  Value   
+# --------------------------------------
+# data_sent    write_xtn  -     @1068   
+#   data       integral   64    'd76    
+#   address    integral   12    'd11    
+#   write      integral   -1    'd1     
+#   xtn_delay  integral   65    'd0     
+#   xtn_type   addr_t     1     GOOD_XTN
+# --------------------------------------
+# 
+# UVM_INFO ../rd_agt_top/ram_rd_driver.sv(101) @ 150: uvm_test_top.ram_envh.ragt_top.agnth.drvh [RAM_RD_DRIVER] printing from driver 
+#  ------------------------------------------------------------------------------------------------------
+# Name                           Type      Size  Value                                                  
+# ------------------------------------------------------------------------------------------------------
+# req                            read_xtn  -     @1171                                                  
+#   begin_time                   time      64    150                                                    
+#   depth                        int       32    'd2                                                    
+#   parent sequence (name)       string    12    single_rxtns                                           
+#   parent sequence (full name)  string    55    uvm_test_top.ram_envh.ragt_top.agnth.seqrh.single_rxtns
+#   sequencer                    string    42    uvm_test_top.ram_envh.ragt_top.agnth.seqrh             
+#   data                         integral  64    17079188377089008805                                   
+#   address                      integral  12    'd11                                                   
+#   read                         integral  -1    'd1                                                    
+#   xtn_delay                    integral  65    'd3278063905062538997                                  
+#   xtn_type                     addr_t    1     GOOD_XTN                                               
+# ------------------------------------------------------------------------------------------------------
+# 
+# UVM_INFO ../rd_agt_top/ram_rd_monitor.sv(110) @ 300: uvm_test_top.ram_envh.ragt_top.agnth.monh [RAM_RD_MONITOR] printing from monitor 
+#  -------------------------------------
+# Name         Type      Size  Value   
+# -------------------------------------
+# data_sent    read_xtn  -     @1076   
+#   data       integral  64    'd76    
+#   address    integral  12    'd11    
+#   read       integral  -1    'd1     
+#   xtn_delay  integral  65    'd0     
+#   xtn_type   addr_t    1     GOOD_XTN
+# -------------------------------------
+# 
+# UVM_INFO ../tb/ram_scoreboard.sv(116) @ 300: uvm_test_top.ram_envh.sb_h [MEM Function] Address = 00b
+# UVM_INFO ../tb/ram_scoreboard.sv(176) @ 300: uvm_test_top.ram_envh.sb_h [ram_scoreboard] Scoreboard - Data Match successful
+# UVM_INFO verilog_src/uvm-1.1d/src/base/uvm_objection.svh(1267) @ 390: reporter [TEST_DONE] 'run' phase is ready to proceed to the 'extract' phase
+# UVM_INFO ../rd_agt_top/ram_rd_driver.sv(126) @ 390: uvm_test_top.ram_envh.ragt_top.agnth.drvh [ram_rd_driver] Report: RAM read driver sent 1 transactions
+# UVM_INFO ../rd_agt_top/ram_rd_monitor.sv(121) @ 390: uvm_test_top.ram_envh.ragt_top.agnth.monh [ram_rd_monitor] Report: RAM Read Monitor Collected 1 Transactions
+# UVM_INFO ../tb/ram_scoreboard.sv(191) @ 390: uvm_test_top.ram_envh.sb_h [ram_scoreboard] MSTB: Simulation Report from ScoreBoard 
+#  Number of Read Transactions from Read agt_top : 1 
+#  Number of Write Transactions from write agt_top : 1 
+#  Number of Read Transactions Dropped : 0 
+#  Number of Read Transactions compared : 1 
+# 
+# 
+# UVM_INFO ../wr_agt_top/ram_wr_driver.sv(130) @ 390: uvm_test_top.ram_envh.wagt_top.agnth.drvh [ram_wr_driver] Report: RAM write driver sent 1 transactions
+# UVM_INFO ../wr_agt_top/ram_wr_monitor.sv(118) @ 390: uvm_test_top.ram_envh.wagt_top.agnth.monh [ram_wr_monitor] Report: RAM Write Monitor Collected 1 Transactions
+# 
+# --- UVM Report Summary ---
+# 
+# ** Report counts by severity
+# UVM_INFO :   18
+# UVM_WARNING :    0
+# UVM_ERROR :    0
+# UVM_FATAL :    0
+# ** Report counts by id
+# [MEM Function]     1
+# [Questa UVM]     2
+# [RAM_RD_DRIVER]     1
+# [RAM_RD_MONITOR]     1
+# [RAM_WR_DRIVER]     1
+# [RAM_WR_MONITOR]     2
+# [RNTST]     1
+# [TEST_DONE]     1
+# [UVMTOP]     2
+# [ram_rd_driver]     1
+# [ram_rd_monitor]     1
+# [ram_scoreboard]     2
+# [ram_wr_driver]     1
+# [ram_wr_monitor]     1
+# ** Note: $finish    : /home/cad/eda/MENTORGRAPHICS/Questasim/questasim/linux_x86_64/../verilog_src/uvm-1.1d/src/base/uvm_root.svh(430)
+#    Time: 390 ns  Iteration: 67  Instance: /top
+# End time: 10:51:22 on Dec 07,2026, Elapsed time: 0:00:01
+# Errors: 0, Warnings: 1

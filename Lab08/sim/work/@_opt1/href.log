@@ -1,0 +1,9 @@
+BEGIN 3:ram_if:fast__2:work
+    wr_address :  1:ram_chip:fast:work
+    data_out :  1:ram_chip:fast:work
+    rd_address :  1:ram_chip:fast:work
+    write :  1:ram_chip:fast:work
+    data_in :  1:ram_chip:fast:work
+    read :  1:ram_chip:fast:work
+    clk :  1:ram_chip:fast:work
+END 

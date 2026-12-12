@@ -1,0 +1,95 @@
+# vsim -vopt -voptargs="+acc" -c -do " log -r /* ;run -all; exit" -l test1.log -sv_seed random work.top 
+# Start time: 10:58:01 on Nov 03,2026
+# ** Note: (vsim-3812) Design is being optimized...
+# ** Warning: (vopt-10587) Some optimizations are turned off because the +acc switch is in effect. This will cause your simulation to run slowly. Please use -access/-debug to maintain needed visibility.
+# Support of the MGLS_LICENSE_FILE and LM_LICENSE_FILE licensing environment variables will be discontinued starting with the 2025.1 release. Please update to using the SALT_LICENSE_SERVER variable.
+# Please contact Siemens EDA Customer Support (https://support.sw.siemens.com/) for assistance.
+# ** Note: (vsim-12126) Error and warning message counts have been restored: Errors=0, Warnings=1.
+# //  Questa Sim-64
+# //  Version 2024.1_2 linux_x86_64 Mar 28 2024
+# //
+# // Unpublished work. Copyright 2024 Siemens
+# //
+# // This material contains trade secrets or otherwise confidential information
+# // owned by Siemens Industry Software Inc. or its affiliates (collectively,
+# // "SISW"), or its licensors. Access to and use of this information is strictly
+# // limited as set forth in the Customer's applicable agreements with SISW.
+# //
+# // This material may not be copied, distributed, or otherwise disclosed outside
+# // of the Customer's facilities without the express written permission of SISW,
+# // and may not be used in any way not expressly authorized by SISW.
+# //
+# Loading sv_std.std
+# Loading mtiUvm.uvm_pkg(fast)
+# Loading work.ram_pkg(fast)
+# Loading mtiUvm.questa_uvm_pkg(fast)
+# Loading work.top(fast)
+# Loading /home/cad/eda/MENTORGRAPHICS/Questasim/questasim/uvm-1.1d/linux_x86_64/uvm_dpi.so
+# Sv_Seed = 80663121
+#  log -r /* 
+# run -all
+# ----------------------------------------------------------------
+# UVM-1.1d
+# (C) 2007-2013 Mentor Graphics Corporation
+# (C) 2007-2013 Cadence Design Systems, Inc.
+# (C) 2006-2013 Synopsys, Inc.
+# (C) 2011-2013 Cypress Semiconductor Corp.
+# ----------------------------------------------------------------
+# 
+#   ***********       IMPORTANT RELEASE NOTES         ************
+# 
+#   You are using a version of the UVM library that has been compiled
+#   with `UVM_NO_DEPRECATED undefined.
+#   See http://www.eda.org/svdb/view.php?id=3313 for more details.
+# 
+#   You are using a version of the UVM library that has been compiled
+#   with `UVM_OBJECT_MUST_HAVE_CONSTRUCTOR undefined.
+#   See http://www.eda.org/svdb/view.php?id=3770 for more details.
+# 
+#       (Specify +UVM_NO_RELNOTES to turn off this notice)
+# 
+# UVM_INFO verilog_src/questa_uvm_pkg-1.2/src/questa_uvm_pkg.sv(277) @ 0: reporter [Questa UVM] QUESTA_UVM-1.2.3
+# UVM_INFO verilog_src/questa_uvm_pkg-1.2/src/questa_uvm_pkg.sv(278) @ 0: reporter [Questa UVM]  questa_uvm::init(+struct)
+# PACKET 0: (write_xtn@466) { data: 'h1b  address: 'h22  write: 'h1  xtn_type: GOOD_XTN  } 
+# PACKET 1: (write_xtn@470) { data: 'h38  address: 'hbb  write: 'h0  xtn_type: GOOD_XTN  } 
+# PACKET 2: (write_xtn@474) { data: 'h39  address: 'h39  write: 'h0  xtn_type: GOOD_XTN  } 
+# PACKET 3: (write_xtn@478) { data: 'h2d  address: 'h4  write: 'h1  xtn_type: GOOD_XTN  } 
+# PACKET 4: (write_xtn@482) { data: 'h15  address: 'h52  write: 'h1  xtn_type: GOOD_XTN  } 
+# PACKET 5: (write_xtn@486) { data: 'h59  address: 'h59  write: 'h1  xtn_type: GOOD_XTN  } 
+# PACKET 6: (write_xtn@490) { data: 'h26  address: 'h55  write: 'h0  xtn_type: GOOD_XTN  } 
+# PACKET 7: (write_xtn@494) { data: 'h52  address: 'h5  write: 'h1  xtn_type: GOOD_XTN  } 
+# PACKET 8: (write_xtn@498) { data: 'h23  address: 'h18  write: 'h1  xtn_type: GOOD_XTN  } 
+# PACKET 9: (write_xtn@502) { data: 'h1d  address: 'h17  write: 'h1  xtn_type: GOOD_XTN  } 
+# ---------------------------------------
+# Name          Type       Size  Value   
+# ---------------------------------------
+# wr_copy_xtnh  write_xtn  -     @506    
+#   data        integral   64    'h59    
+#   address     integral   16    'h59    
+#   write       integral   1     'h0     
+#   xtn_type    addr_t     1     GOOD_XTN
+# ---------------------------------------
+# SUCCESSFull
+# successfull
+# ----------------------------------------
+# Name           Type       Size  Value   
+# ----------------------------------------
+# wr_clone_xtnh  write_xtn  -     @510    
+#   data         integral   64    'h3e8   
+#   address      integral   16    'h59    
+#   write        integral   1     'h0     
+#   xtn_type     addr_t     1     GOOD_XTN
+# ----------------------------------------
+# hello---------------------------------------
+# Name          Type       Size  Value   
+# ---------------------------------------
+# wr_copy_xtnh  write_xtn  -     @506    
+#   data        integral   64    'h59    
+#   address     integral   16    'h59    
+#   write       integral   1     'h0     
+#   xtn_type    addr_t     1     GOOD_XTN
+# ---------------------------------------
+# 
+#  exit
+# End time: 10:58:04 on Nov 03,2026, Elapsed time: 0:00:03
+# Errors: 0, Warnings: 1

@@ -1,0 +1,280 @@
+Command: /home2/B132B/SuhasH/VLSI_RN_OFFLINE/UVM_LABS/extra_assignments/sequencer_arbitration/sim/./simv -a test.log +ntb_random_seed_automatic +UVM_TESTNAME=ram_seqr_arb_test
+Chronologic VCS simulator copyright 1991-2025
+Contains Synopsys proprietary information.
+Compiler version X-2025.06_Full64; Runtime version X-2025.06_Full64;  Nov 26 12:24 2026
+NOTE: automatic random seed used: 1618797163
+----------------------------------------------------------------
+UVM-1.1d.Synopsys
+(C) 2007-2013 Mentor Graphics Corporation
+(C) 2007-2013 Cadence Design Systems, Inc.
+(C) 2006-2013 Synopsys, Inc.
+(C) 2011-2013 Cypress Semiconductor Corp.
+----------------------------------------------------------------
+
+  ***********       IMPORTANT RELEASE NOTES         ************
+
+  You are using a version of the UVM library that has been compiled
+  with `UVM_NO_DEPRECATED undefined.
+  See http://www.eda.org/svdb/view.php?id=3313 for more details.
+
+  You are using a version of the UVM library that has been compiled
+  with `UVM_OBJECT_MUST_HAVE_CONSTRUCTOR undefined.
+  See http://www.eda.org/svdb/view.php?id=3770 for more details.
+
+      (Specify +UVM_NO_RELNOTES to turn off this notice)
+
+UVM_INFO @ 0: reporter [RNTST] Running test ram_seqr_arb_test...
+UVM_INFO ../tb/ram_env.sv(64) @ 0: uvm_test_top.ram_envh [RAM_ram_env] THIS IS BUILD PHASE OF ram_env
+UVM_INFO @ 0: reporter [UVMTOP] UVM testbench topology:
+--------------------------------------------------------------
+Name                       Type                    Size  Value
+--------------------------------------------------------------
+uvm_test_top               ram_seqr_arb_test       -     @457 
+  ram_envh                 ram_env                 -     @470 
+    wr_agnth               ram_wr_agent            -     @478 
+      drvh                 ram_wr_driver           -     @499 
+        rsp_port           uvm_analysis_port       -     @516 
+        seq_item_port      uvm_seq_item_pull_port  -     @507 
+      monh                 ram_wr_monitor          -     @491 
+      seqrh                ram_wr_sequencer        -     @525 
+        rsp_export         uvm_analysis_export     -     @533 
+        seq_item_export    uvm_seq_item_pull_imp   -     @639 
+        arbitration_queue  array                   0     -    
+        lock_queue         array                   0     -    
+        num_last_reqs      integral                32    'd1  
+        num_last_rsps      integral                32    'd1  
+--------------------------------------------------------------
+
+UVM_INFO ../wr_agt_top/ram_wr_monitor.sv(51) @ 0: uvm_test_top.ram_envh.wr_agnth.monh [RAM_WR_MONITOR] THIS IS MONITOR IN RUN
+UVM_INFO ../test/ram_test.sv(128) @ 0: uvm_test_top [ram_seqr_arb_test] The current arbitration set is: SEQ_ARB_STRICT_RANDOM
+UVM_INFO ../wr_agt_top/ram_wr_driver.sv(75) @ 0: uvm_test_top.ram_envh.wr_agnth.drvh [DRIVER] Displaying the Driver Data
+--------------------------------------------------------------------------------------------------
+Name                           Type       Size  Value                                             
+--------------------------------------------------------------------------------------------------
+req                            write_xtn  -     @696                                              
+  begin_time                   time       64    0                                                 
+  depth                        int        32    'd2                                               
+  parent sequence (name)       string     13    ram_even_seqh                                     
+  parent sequence (full name)  string     50    uvm_test_top.ram_envh.wr_agnth.seqrh.ram_even_seqh
+  sequencer                    string     36    uvm_test_top.ram_envh.wr_agnth.seqrh              
+  data                         integral   64    'd60                                              
+  address                      integral   12    'd0                                               
+  write                        integral   -1    'd1                                               
+  xtn_delay                    integral   65    'd4138038535183637271                             
+  xtn_type                     addr_t     1     GOOD_XTN                                          
+--------------------------------------------------------------------------------------------------
+UVM_INFO ../wr_agt_top/ram_wr_driver.sv(75) @ 0: uvm_test_top.ram_envh.wr_agnth.drvh [DRIVER] Displaying the Driver Data
+-------------------------------------------------------------------------------------------------
+Name                           Type       Size  Value                                            
+-------------------------------------------------------------------------------------------------
+req                            write_xtn  -     @692                                             
+  begin_time                   time       64    0                                                
+  depth                        int        32    'd2                                              
+  parent sequence (name)       string     12    ram_odd_seqh                                     
+  parent sequence (full name)  string     49    uvm_test_top.ram_envh.wr_agnth.seqrh.ram_odd_seqh
+  sequencer                    string     36    uvm_test_top.ram_envh.wr_agnth.seqrh             
+  data                         integral   64    'd85                                             
+  address                      integral   12    'd1                                              
+  write                        integral   -1    'd1                                              
+  xtn_delay                    integral   65    'd17062114881775328031                           
+  xtn_type                     addr_t     1     GOOD_XTN                                         
+-------------------------------------------------------------------------------------------------
+UVM_INFO ../wr_agt_top/ram_wr_driver.sv(75) @ 0: uvm_test_top.ram_envh.wr_agnth.drvh [DRIVER] Displaying the Driver Data
+-------------------------------------------------------------------------------------------------
+Name                           Type       Size  Value                                            
+-------------------------------------------------------------------------------------------------
+req                            write_xtn  -     @707                                             
+  begin_time                   time       64    0                                                
+  depth                        int        32    'd2                                              
+  parent sequence (name)       string     12    ram_odd_seqh                                     
+  parent sequence (full name)  string     49    uvm_test_top.ram_envh.wr_agnth.seqrh.ram_odd_seqh
+  sequencer                    string     36    uvm_test_top.ram_envh.wr_agnth.seqrh             
+  data                         integral   64    'd30                                             
+  address                      integral   12    'd2                                              
+  write                        integral   -1    'd1                                              
+  xtn_delay                    integral   65    'd14498615571657064542                           
+  xtn_type                     addr_t     1     GOOD_XTN                                         
+-------------------------------------------------------------------------------------------------
+UVM_INFO ../wr_agt_top/ram_wr_driver.sv(75) @ 0: uvm_test_top.ram_envh.wr_agnth.drvh [DRIVER] Displaying the Driver Data
+--------------------------------------------------------------------------------------------------
+Name                           Type       Size  Value                                             
+--------------------------------------------------------------------------------------------------
+req                            write_xtn  -     @703                                              
+  begin_time                   time       64    0                                                 
+  depth                        int        32    'd2                                               
+  parent sequence (name)       string     13    ram_even_seqh                                     
+  parent sequence (full name)  string     50    uvm_test_top.ram_envh.wr_agnth.seqrh.ram_even_seqh
+  sequencer                    string     36    uvm_test_top.ram_envh.wr_agnth.seqrh              
+  data                         integral   64    'd77                                              
+  address                      integral   12    'd1                                               
+  write                        integral   -1    'd1                                               
+  xtn_delay                    integral   65    'd4724857829365936257                             
+  xtn_type                     addr_t     1     GOOD_XTN                                          
+--------------------------------------------------------------------------------------------------
+UVM_INFO ../wr_agt_top/ram_wr_driver.sv(75) @ 0: uvm_test_top.ram_envh.wr_agnth.drvh [DRIVER] Displaying the Driver Data
+--------------------------------------------------------------------------------------------------
+Name                           Type       Size  Value                                             
+--------------------------------------------------------------------------------------------------
+req                            write_xtn  -     @717                                              
+  begin_time                   time       64    0                                                 
+  depth                        int        32    'd2                                               
+  parent sequence (name)       string     13    ram_even_seqh                                     
+  parent sequence (full name)  string     50    uvm_test_top.ram_envh.wr_agnth.seqrh.ram_even_seqh
+  sequencer                    string     36    uvm_test_top.ram_envh.wr_agnth.seqrh              
+  data                         integral   64    'd23                                              
+  address                      integral   12    'd2                                               
+  write                        integral   -1    'd1                                               
+  xtn_delay                    integral   65    'd14025786135540977137                            
+  xtn_type                     addr_t     1     GOOD_XTN                                          
+--------------------------------------------------------------------------------------------------
+UVM_INFO ../wr_agt_top/ram_wr_driver.sv(75) @ 0: uvm_test_top.ram_envh.wr_agnth.drvh [DRIVER] Displaying the Driver Data
+-------------------------------------------------------------------------------------------------
+Name                           Type       Size  Value                                            
+-------------------------------------------------------------------------------------------------
+req                            write_xtn  -     @711                                             
+  begin_time                   time       64    0                                                
+  depth                        int        32    'd2                                              
+  parent sequence (name)       string     12    ram_odd_seqh                                     
+  parent sequence (full name)  string     49    uvm_test_top.ram_envh.wr_agnth.seqrh.ram_odd_seqh
+  sequencer                    string     36    uvm_test_top.ram_envh.wr_agnth.seqrh             
+  data                         integral   64    'd53                                             
+  address                      integral   12    'd3                                              
+  write                        integral   -1    'd1                                              
+  xtn_delay                    integral   65    'd5489890853397655906                            
+  xtn_type                     addr_t     1     GOOD_XTN                                         
+-------------------------------------------------------------------------------------------------
+UVM_INFO ../wr_agt_top/ram_wr_driver.sv(75) @ 0: uvm_test_top.ram_envh.wr_agnth.drvh [DRIVER] Displaying the Driver Data
+--------------------------------------------------------------------------------------------------
+Name                           Type       Size  Value                                             
+--------------------------------------------------------------------------------------------------
+req                            write_xtn  -     @688                                              
+  begin_time                   time       64    0                                                 
+  depth                        int        32    'd2                                               
+  parent sequence (name)       string     13    ram_rand_seqh                                     
+  parent sequence (full name)  string     50    uvm_test_top.ram_envh.wr_agnth.seqrh.ram_rand_seqh
+  sequencer                    string     36    uvm_test_top.ram_envh.wr_agnth.seqrh              
+  data                         integral   64    'd30                                              
+  address                      integral   12    'd55                                              
+  write                        integral   -1    'd0                                               
+  xtn_delay                    integral   65    'd15613160180643025436                            
+  xtn_type                     addr_t     1     GOOD_XTN                                          
+--------------------------------------------------------------------------------------------------
+UVM_INFO ../wr_agt_top/ram_wr_driver.sv(75) @ 0: uvm_test_top.ram_envh.wr_agnth.drvh [DRIVER] Displaying the Driver Data
+------------------------------------------------------------------------------------------------------------
+Name                           Type       Size  Value                                                       
+------------------------------------------------------------------------------------------------------------
+req                            write_xtn  -     @680                                                        
+  begin_time                   time       64    0                                                           
+  depth                        int        32    'd2                                                         
+  parent sequence (name)       string     23    ram_single_addr_wr_xtns                                     
+  parent sequence (full name)  string     60    uvm_test_top.ram_envh.wr_agnth.seqrh.ram_single_addr_wr_xtns
+  sequencer                    string     36    uvm_test_top.ram_envh.wr_agnth.seqrh                        
+  data                         integral   64    'd74                                                        
+  address                      integral   12    'd55                                                        
+  write                        integral   -1    'd0                                                         
+  xtn_delay                    integral   65    'd4470773332106764112                                       
+  xtn_type                     addr_t     1     GOOD_XTN                                                    
+------------------------------------------------------------------------------------------------------------
+UVM_INFO ../wr_agt_top/ram_wr_driver.sv(75) @ 0: uvm_test_top.ram_envh.wr_agnth.drvh [DRIVER] Displaying the Driver Data
+------------------------------------------------------------------------------------------------------------
+Name                           Type       Size  Value                                                       
+------------------------------------------------------------------------------------------------------------
+req                            write_xtn  -     @723                                                        
+  begin_time                   time       64    0                                                           
+  depth                        int        32    'd2                                                         
+  parent sequence (name)       string     23    ram_single_addr_wr_xtns                                     
+  parent sequence (full name)  string     60    uvm_test_top.ram_envh.wr_agnth.seqrh.ram_single_addr_wr_xtns
+  sequencer                    string     36    uvm_test_top.ram_envh.wr_agnth.seqrh                        
+  data                         integral   64    'd64                                                        
+  address                      integral   12    'd55                                                        
+  write                        integral   -1    'd1                                                         
+  xtn_delay                    integral   65    'd1598270179131839523                                       
+  xtn_type                     addr_t     1     GOOD_XTN                                                    
+------------------------------------------------------------------------------------------------------------
+UVM_INFO ../wr_agt_top/ram_wr_driver.sv(75) @ 0: uvm_test_top.ram_envh.wr_agnth.drvh [DRIVER] Displaying the Driver Data
+------------------------------------------------------------------------------------------------------------
+Name                           Type       Size  Value                                                       
+------------------------------------------------------------------------------------------------------------
+req                            write_xtn  -     @727                                                        
+  begin_time                   time       64    0                                                           
+  depth                        int        32    'd2                                                         
+  parent sequence (name)       string     23    ram_single_addr_wr_xtns                                     
+  parent sequence (full name)  string     60    uvm_test_top.ram_envh.wr_agnth.seqrh.ram_single_addr_wr_xtns
+  sequencer                    string     36    uvm_test_top.ram_envh.wr_agnth.seqrh                        
+  data                         integral   64    'd30                                                        
+  address                      integral   12    'd55                                                        
+  write                        integral   -1    'd0                                                         
+  xtn_delay                    integral   65    'd13649962166291280687                                      
+  xtn_type                     addr_t     1     GOOD_XTN                                                    
+------------------------------------------------------------------------------------------------------------
+UVM_INFO ../wr_agt_top/ram_wr_driver.sv(75) @ 0: uvm_test_top.ram_envh.wr_agnth.drvh [DRIVER] Displaying the Driver Data
+----------------------------------------------------------------------------------------------------
+Name                           Type       Size  Value                                               
+----------------------------------------------------------------------------------------------------
+req                            write_xtn  -     @684                                                
+  begin_time                   time       64    0                                                   
+  depth                        int        32    'd2                                                 
+  parent sequence (name)       string     15    ram_single_seqh                                     
+  parent sequence (full name)  string     52    uvm_test_top.ram_envh.wr_agnth.seqrh.ram_single_seqh
+  sequencer                    string     36    uvm_test_top.ram_envh.wr_agnth.seqrh                
+  data                         integral   64    'd90                                                
+  address                      integral   12    'd55                                                
+  write                        integral   -1    'd0                                                 
+  xtn_delay                    integral   65    'd6845582944571648845                               
+  xtn_type                     addr_t     1     GOOD_XTN                                            
+----------------------------------------------------------------------------------------------------
+UVM_INFO ../wr_agt_top/ram_wr_driver.sv(75) @ 0: uvm_test_top.ram_envh.wr_agnth.drvh [DRIVER] Displaying the Driver Data
+----------------------------------------------------------------------------------------------------
+Name                           Type       Size  Value                                               
+----------------------------------------------------------------------------------------------------
+req                            write_xtn  -     @733                                                
+  begin_time                   time       64    0                                                   
+  depth                        int        32    'd2                                                 
+  parent sequence (name)       string     15    ram_single_seqh                                     
+  parent sequence (full name)  string     52    uvm_test_top.ram_envh.wr_agnth.seqrh.ram_single_seqh
+  sequencer                    string     36    uvm_test_top.ram_envh.wr_agnth.seqrh                
+  data                         integral   64    'd66                                                
+  address                      integral   12    'd55                                                
+  write                        integral   -1    'd1                                                 
+  xtn_delay                    integral   65    'd7531850262573942991                               
+  xtn_type                     addr_t     1     GOOD_XTN                                            
+----------------------------------------------------------------------------------------------------
+UVM_INFO ../wr_agt_top/ram_wr_driver.sv(75) @ 0: uvm_test_top.ram_envh.wr_agnth.drvh [DRIVER] Displaying the Driver Data
+----------------------------------------------------------------------------------------------------
+Name                           Type       Size  Value                                               
+----------------------------------------------------------------------------------------------------
+req                            write_xtn  -     @737                                                
+  begin_time                   time       64    0                                                   
+  depth                        int        32    'd2                                                 
+  parent sequence (name)       string     15    ram_single_seqh                                     
+  parent sequence (full name)  string     52    uvm_test_top.ram_envh.wr_agnth.seqrh.ram_single_seqh
+  sequencer                    string     36    uvm_test_top.ram_envh.wr_agnth.seqrh                
+  data                         integral   64    'd77                                                
+  address                      integral   12    'd55                                                
+  write                        integral   -1    'd0                                                 
+  xtn_delay                    integral   65    'd4222014752907917921                               
+  xtn_type                     addr_t     1     GOOD_XTN                                            
+----------------------------------------------------------------------------------------------------
+UVM_INFO /home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm/base/uvm_objection.svh(1274) @ 0: reporter [TEST_DONE] 'run' phase is ready to proceed to the 'extract' phase
+
+--- UVM Report Summary ---
+
+** Report counts by severity
+UVM_INFO :   19
+UVM_WARNING :    0
+UVM_ERROR :    0
+UVM_FATAL :    0
+** Report counts by id
+[DRIVER]    13
+[RAM_WR_MONITOR]     1
+[RAM_ram_env]     1
+[RNTST]     1
+[TEST_DONE]     1
+[UVMTOP]     1
+[ram_seqr_arb_test]     1
+$finish called from file "/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm/base/uvm_root.svh", line 437.
+$finish at simulation time                    0
+           V C S   S i m u l a t i o n   R e p o r t 
+Time: 0 ps
+CPU Time:      0.250 seconds;       Data structure size:   0.6Mb
+Thu Nov 26 12:24:26 2026
